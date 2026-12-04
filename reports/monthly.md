@@ -1,6 +1,6 @@
 # Monthly operating statistics
 
-Generated 2026-12-04 06:30 JST from live MT5 account history (`scripts/monthly_report.py --markdown`).
+Generated 2026-12-05 06:30 JST from live MT5 account history (`scripts/monthly_report.py --markdown`).
 
 One closed **position** counts as one trade (partial closes collapse) and its PnL includes commission and swap on every deal of the position. Months are JST calendar months; a month with no trades is shown as a zero row. Deposits and withdrawals are reported separately from trading PnL, so a funded month cannot read as a winning one. All amounts in JPY.
 
@@ -10,7 +10,7 @@ One closed **position** counts as one trade (partial closes collapse) and its Pn
 |---|---:|---:|---:|---:|---:|
 | 1 (***431) | 3 | 153 | 22.9 | 0.31 | -255,775 |
 | 2 (***128) | 6 | 611 | 25.5 | 0.53 | -336,966 |
-| 3 (***497) | 6 | 91 | 42.9 | 0.88 | -17,728 |
+| 3 (***497) | 6 | 92 | 42.4 | 0.85 | -22,662 |
 | 4 (***565) | 5 | 379 | 43.0 | 0.79 | -9,745 |
 | 5 (***010) | 3 | 21 | 23.8 | 0.09 | -120,068 |
 
@@ -22,9 +22,9 @@ These describe **the positions open at this snapshot**. For a book that is genui
 
 | account | notional | equity | leverage | financing/yr | as % of equity |
 |---|---:|---:|---:|---:|---:|
-| 1 | 633,131 | 716,058 | 0.9x | -35,345 | -4.9% |
-| 2 | 576,275 | 591,588 | 1.0x | -32,188 * | -5.4% * |
-| 4 | 110,003 | 93,709 | 1.2x | +1,843 * | +2.0% * |
+| 1 | 630,823 | 714,358 | 0.9x | -35,326 | -4.9% |
+| 2 | 574,397 | 593,703 | 1.0x | -32,316 * | -5.4% * |
+| 4 | 109,308 | 94,592 | 1.2x | +1,890 * | +2.0% * |
 
 \* **Provisional.** Swap is not charged evenly — the weekend is billed on a single night at triple rate — so the charge arrives in weekly lumps while the days it is divided by accrue daily. The reading swings across the week, by roughly ±29% at a week held and ±7% at a month, so these are worth reading as numbers near a month, not before.
 
@@ -66,9 +66,9 @@ Open positions — **not** counted in the tables above, because nothing has been
 
 | strategy | positions | volume | unrealised | of which swap | notional |
 |---|---:|---:|---:|---:|---:|
-| buyhold | 89 | 52.40 | -5,198 | -6,971 | 633,131 |
+| buyhold | 89 | 52.40 | -6,898 | -7,064 | 630,823 |
 
-Financing: **-97/day** → **-35,345/yr**, **-5.6%/yr of notional**, measured over 89 position(s) held at least a day. A CFD pays this every night the position is held; a cash share or an ETF pays none of it.
+Financing: **-97/day** → **-35,326/yr**, **-5.6%/yr of notional**, measured over 89 position(s) held at least a day. A CFD pays this every night the position is held; a cash share or an ETF pays none of it.
 
 ## Account 2 (***128)
 
@@ -112,23 +112,23 @@ Open positions — **not** counted in the tables above, because nothing has been
 
 | strategy | positions | volume | unrealised | of which swap | notional |
 |---|---:|---:|---:|---:|---:|
-| macd | 8 | 28.50 | +21,315 | -908 | 576,275 |
+| macd | 8 | 28.50 | +23,430 | -1,000 | 574,397 |
 
-Financing: **-88/day** → **-32,188/yr**, **-5.6%/yr of notional**, measured over 8 position(s) held at least a day. A CFD pays this every night the position is held; a cash share or an ETF pays none of it.
+Financing: **-89/day** → **-32,316/yr**, **-5.6%/yr of notional**, measured over 8 position(s) held at least a day. A CFD pays this every night the position is held; a cash share or an ETF pays none of it.
 
-**This rate is provisional** — roughly **±15%** at this age. The book is 13.1 day(s) old, and swap is not charged evenly: the weekend is billed on a single night at triple rate, so the charge arrives in weekly lumps while the days it is divided by accrue daily. The reading therefore swings across the week — jumping on the triple night, decaying every day after — with the swing shrinking as roughly 1/days. It is worth reading as a number near 28 days, not before.
+**This rate is provisional** — roughly **±14%** at this age. The book is 14.1 day(s) old, and swap is not charged evenly: the weekend is billed on a single night at triple rate, so the charge arrives in weekly lumps while the days it is divided by accrue daily. The reading therefore swings across the week — jumping on the triple night, decaying every day after — with the swing shrinking as roughly 1/days. It is worth reading as a number near 28 days, not before.
 
 ## Account 3 (***497)
 
 | month | trades | win % | PF | gross + | gross - | net | in/out | end balance |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-07 | 3 | 0.0 | 0.00 | 0 | -7,474 | -7,474 | -122 | 30,354 |
-| 2026-08 | 2 | 50.0 | 10.37 | +3,672 | -354 | +3,318 | -16,186 | 17,486 |
-| 2026-09 | 63 | 46.0 | 0.98 | +83,112 | -84,677 | -1,565 | -15,921 | 0 |
-| 2026-10 | 0 | 0.0 | 0.00 | 0 | 0 | 0 | 0 | 0 |
-| 2026-11 | 11 | 45.5 | 1.05 | +26,840 | -25,483 | +1,357 | +12,000 | 13,357 |
-| 2026-12 | 12 | 33.3 | 0.57 | +17,963 | -31,327 | -13,364 | +7 | 0 |
-| **total** | **91** | **42.9** | | | | **-17,728** | | **0** |
+| 2026-07 | 3 | 0.0 | 0.00 | 0 | -7,474 | -7,474 | -122 | 28,354 |
+| 2026-08 | 2 | 50.0 | 10.37 | +3,672 | -354 | +3,318 | -16,186 | 15,486 |
+| 2026-09 | 63 | 46.0 | 0.98 | +83,112 | -84,677 | -1,565 | -15,921 | -2,000 |
+| 2026-10 | 0 | 0.0 | 0.00 | 0 | 0 | 0 | 0 | -2,000 |
+| 2026-11 | 11 | 45.5 | 1.05 | +26,840 | -25,483 | +1,357 | +12,000 | 11,357 |
+| 2026-12 | 13 | 30.8 | 0.50 | +17,963 | -36,261 | -18,298 | +12,007 | 5,066 |
+| **total** | **92** | **42.4** | | | | **-22,662** | | **5,066** |
 
 By strategy:
 
@@ -138,14 +138,14 @@ By strategy:
 | 2026-08 | manual | +3,318 | 2 |
 | 2026-09 | manual | -1,565 | 63 |
 | 2026-11 | manual | +1,357 | 11 |
-| 2026-12 | manual | -13,364 | 12 |
+| 2026-12 | manual | -18,298 | 13 |
 
 How trades ended:
 
 | exit | trades |
 |---|---:|
 | closed by hand | 87 |
-| stop loss | 3 |
+| stop loss | 4 |
 | **margin stop-out** | 1 |
 
 **1 position(s) were closed by the broker for margin, not by a decision.** A stop-out means the account ran out of cover while the positions were still open — the size was the problem, whatever the trades were doing.
@@ -182,11 +182,11 @@ Open positions — **not** counted in the tables above, because nothing has been
 
 | strategy | positions | volume | unrealised | of which swap | notional |
 |---|---:|---:|---:|---:|---:|
-| bollrci | 11 | 13.00 | +3,454 | +29 | 110,003 |
+| bollrci | 11 | 13.00 | +4,337 | +35 | 109,308 |
 
-Financing: **+5/day** → **+1,843/yr**, **+1.7%/yr of notional**, measured over 11 position(s) held at least a day. A CFD pays this every night the position is held; a cash share or an ETF pays none of it.
+Financing: **+5/day** → **+1,890/yr**, **+1.7%/yr of notional**, measured over 11 position(s) held at least a day. A CFD pays this every night the position is held; a cash share or an ETF pays none of it.
 
-**This rate is provisional** — roughly **±24%** at this age. The book is 8.2 day(s) old, and swap is not charged evenly: the weekend is billed on a single night at triple rate, so the charge arrives in weekly lumps while the days it is divided by accrue daily. The reading therefore swings across the week — jumping on the triple night, decaying every day after — with the swing shrinking as roughly 1/days. It is worth reading as a number near 28 days, not before.
+**This rate is provisional** — roughly **±22%** at this age. The book is 9.2 day(s) old, and swap is not charged evenly: the weekend is billed on a single night at triple rate, so the charge arrives in weekly lumps while the days it is divided by accrue daily. The reading therefore swings across the week — jumping on the triple night, decaying every day after — with the swing shrinking as roughly 1/days. It is worth reading as a number near 28 days, not before.
 
 ## Account 5 (***010)
 
